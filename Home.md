@@ -1,70 +1,124 @@
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## better catch error using coersing
 
-## Available Scripts
-
-In the project directory, you can run:
-
-### `yarn start`
-
-Runs the app in the development mode.<br />
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
-
-The page will reload if you make edits.<br />
-You will also see any lint errors in the console.
-
-### `yarn test`
-
-Launches the test runner in the interactive watch mode.<br />
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `yarn build`
-
-Builds the app for production to the `build` folder.<br />
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.<br />
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `yarn eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/code-splitting
-
-### Analyzing the Bundle Size
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size
-
-### Making a Progressive Web App
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app
-
-### Advanced Configuration
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/advanced-configuration
-
-### Deployment
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/deployment
-
-### `yarn build` fails to minify
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify
+try {
+// condition
+}catch(e) {
+if (e instance of Error){
+ return e.message
+}
+}
 
 
+## narrow down branches of union type
+
+const coerseAmount = (amount:number | {amount:number}) => {
+ if (typeof amount === 'object'){
+    return amount
+}
+return amount.amount
+}
+
+assign dynamic keys
+
+ const cache: Record<string, string> = {};
+
+
+
+
+## type arguments passing
+//before :  const guitarist = new Set(); it will be unknown and you will be able to pass either string or number
+
+  const guitarist = new Set<string>();
+
+  guitarist.add('aaaa');
+  guitarist.add(1);
+
+
+function length<T>(list: List<T>) {
+  return list.rest === undefined ? 0 : 1 + length(list.rest);
+}
+This function does not do anything with the elements of the list, so it can be generic over the element type.
+
+
+
+
+## use this better 
+
+class Queue<T> {
+  private data = [];
+  push = (item: T) => this.data.push(item);
+  pop = (): T => this.data.shift();
+}
+
+class Queue {
+       private data = [];
+       push = (item) => this.data.push(item);
+       pop = () => this.data.shift();
+      }
+
+      const queue = new Queue();
+      queue.push(0);
+      queue.push("1"); // Oops a mistake
+
+
+## Adding or implement new  dynamic properties in a type
+
+type User = {
+  id: number;
+  name: string;
+} & adminRole;
+type adminRole =
+  | {
+      role: 'admin';
+      password: string;
+    }
+  | { role: 'user' };
+  
+export const defaultUser: User = {
+  id: 1,
+  name: 'aaa',
+  role: 'admin',
+};
+
+function with generic variable 
+
+const amp<T> = (val:T) => {
+return val
+}
+
+
+
+## dont use return type unless ....
+
+type Event = 'WINDOW_FOCUSED' | 'WINDOW_BLURRED';
+type StateD = {
+  lastUpdate: number;
+  isFocused: boolean;
+};
+
+export const handleState = (event: Event): StateD => {
+  if (event === 'WINDOW_BLURRED') {
+    return { isFocused: false, lastUpdate: Date.now() };
+  } else {
+    return { isFocused: true, lastUpdate: Date.now() };
+  }
+};
+
+
+## make sure objects have required props
+
+interface starship {
+  name:string;
+  enable:boolean;
+}
+
+const starships: Record<string, starship> = {
+    one:{
+      name:"wakoko",
+      enable:true
+    },
+    two:{
+      name:"wahihi",
+      enable:false
+    }
+}
