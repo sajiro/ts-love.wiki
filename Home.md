@@ -7,7 +7,7 @@ if (e instance of Error){
  return e.message
 }
 }
-```js
+```
 
 
 ## narrow down branches of union type
@@ -20,32 +20,34 @@ return amount.amount
 }
 ```
 
-assign dynamic keys
+## assign dynamic keys
 
- const cache: Record<string, string> = {};
+ ```const cache: Record<string, string> = {};
+```
 
 
 
 
 ## type arguments passing
 //before :  const guitarist = new Set(); it will be unknown and you will be able to pass either string or number
-
+```
   const guitarist = new Set<string>();
 
   guitarist.add('aaaa');
   guitarist.add(1);
-
-
+```
+```
 function length<T>(list: List<T>) {
   return list.rest === undefined ? 0 : 1 + length(list.rest);
 }
+```
 This function does not do anything with the elements of the list, so it can be generic over the element type.
 
 
 
 
 ## use this better 
-
+```
 class Queue<T> {
   private data = [];
   push = (item: T) => this.data.push(item);
@@ -62,9 +64,9 @@ class Queue {
       queue.push(0);
       queue.push("1"); // Oops a mistake
 
-
+```
 ## Adding or implement new  dynamic properties in a type
-
+```
 type User = {
   id: number;
   name: string;
@@ -81,17 +83,17 @@ export const defaultUser: User = {
   name: 'aaa',
   role: 'admin',
 };
-
+```
 function with generic variable 
-
+```
 const amp<T> = (val:T) => {
 return val
 }
-
+```
 
 
 ## dont use return type unless ....
-
+```
 type Event = 'WINDOW_FOCUSED' | 'WINDOW_BLURRED';
 type StateD = {
   lastUpdate: number;
@@ -105,10 +107,10 @@ export const handleState = (event: Event): StateD => {
     return { isFocused: true, lastUpdate: Date.now() };
   }
 };
-
+```
 
 ## make sure objects have required props
-
+```
 interface starship {
   name:string;
   enable:boolean;
@@ -124,3 +126,5 @@ const starships: Record<string, starship> = {
       enable:false
     }
 }
+
+```
