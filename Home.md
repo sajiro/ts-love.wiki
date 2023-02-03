@@ -136,3 +136,10 @@ const content = undefined
 const { item } = content || {}
 console.log(item)                       // undefined
 ```
+
+## Create new type based on old type but add new properties 
+
+```type IEventInfoType = Pick<ISendEventRequestBody, 'type' | 'subject'> & {
+  status: string;
+};
+```
