@@ -12,12 +12,13 @@ if (e instance of Error){
 
 ## narrow down branches of union type
 
-const coerseAmount = (amount:number | {amount:number}) => {
+```const coerseAmount = (amount:number | {amount:number}) => {
  if (typeof amount === 'object'){
     return amount
 }
 return amount.amount
 }
+```
 
 assign dynamic keys
 
