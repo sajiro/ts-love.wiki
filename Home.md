@@ -129,3 +129,10 @@ const starships: Record<string, starship> = {
 }
 
 ```
+
+## short circuit evaluation
+```
+const content = undefined
+const { item } = content || {}
+console.log(item)                       // undefined
+```
