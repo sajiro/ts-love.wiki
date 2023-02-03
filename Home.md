@@ -22,7 +22,8 @@ return amount.amount
 
 ## assign dynamic keys
 
- ```const cache: Record<string, string> = {};
+ ```
+const cache: Record<string, string> = {};
 ```
 
 
