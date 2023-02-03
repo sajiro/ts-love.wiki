@@ -140,6 +140,15 @@ console.log(item)                       // undefined
 ## Create new type based on old type but add new properties 
 
 ```
+export interface ISendEventRequestBody {
+  idType: string;
+  id: string;
+  tags: string[];
+  type?: CommonEventType;
+  subject: string;
+  messageData: string;
+}
+
 type IEventInfoType = Pick<ISendEventRequestBody, 'type' | 'subject'> & {
   status: string;
 };
