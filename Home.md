@@ -7,7 +7,7 @@ if (e instance of Error){
  return e.message
 }
 }
-```
+```js
 
 
 ## narrow down branches of union type
