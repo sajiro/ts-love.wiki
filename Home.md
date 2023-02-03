@@ -1,12 +1,12 @@
 ## better catch error using coersing
 
-try {
+```try {
 // condition
 }catch(e) {
 if (e instance of Error){
  return e.message
 }
-}
+}```
 
 
 ## narrow down branches of union type
