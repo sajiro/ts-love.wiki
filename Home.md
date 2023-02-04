@@ -1,4 +1,4 @@
-## Create Table component
+## Create Table component using Generics
 
 ```
 interface TableProps<TItem> {
