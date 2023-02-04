@@ -1,3 +1,13 @@
+## Use generic function 
+
+```
+
+const returnAmp = <TItem>(t:IItem) => {
+return t
+} 
+
+```
+
 ## Use generic interface 
 
 ```
