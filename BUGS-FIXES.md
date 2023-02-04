@@ -1,0 +1,1 @@
+1. https://dev.to/tlylt/typescript-generic-function-reported-as-jsx-error-57nf
