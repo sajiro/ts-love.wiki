@@ -25,7 +25,7 @@ id:number;
     name:string;
 }>
 
-
+```
 
 ## Create Table component using Generics
 
