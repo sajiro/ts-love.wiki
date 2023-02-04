@@ -1,3 +1,16 @@
+## Create new set 
+
+```
+
+const createSet = <TItem> () : Set<TItem> => {
+return new Set()
+} 
+
+const strinSet = createSet<string>();
+const numSet = createSet<number>();
+const unknownSet = createSet();
+
+```
 ## Use generic function 
 
 ```
