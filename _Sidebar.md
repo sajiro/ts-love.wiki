@@ -1,4 +1,4 @@
 
 1. [HOME](https://github.com/sajiro/ts-love/wiki)
 2. [BUGS/FIXES](https://github.com/sajiro/ts-love/wiki/BUGS-FIXES)
-3. [USEFUL] (https://github.com/sajiro/ts-love/wiki/USEFUL)
+3. [USEFUL](https://github.com/sajiro/ts-love/wiki/USEFUL)
