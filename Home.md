@@ -1,3 +1,36 @@
+## Create Table component
+
+```
+interface TableProps<TItem> {
+items:TItem[];
+renderItem:(item:TItem) => React.Reactnode;
+}
+
+export const Table = <TItem,>(props:TableProps<TItem>) =>{
+return null
+}
+
+export const Component = () => {
+return (
+<>
+<Table 
+ items={[ { id: '1', firstname : 'aaaaa'}]}
+renderItem = { (item) => {
+item.firstName
+return null
+}} ></Table>
+<Table 
+ items={[ { id: '1', hina : 'bbbb'}]}
+renderItem = { (item) => {
+item.firstName
+return null
+}} ></Table>
+</>
+
+)
+}
+```
+
 ## better catch error using coersing
 
 ```try {
