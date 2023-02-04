@@ -1,3 +1,32 @@
+## Use generic interface 
+
+```
+interface DataWrapper<Tdata> {
+  data:Tdata
+}
+
+type userData = DataWrapper<User>
+
+export  interface User {
+   id:number;
+    name:string;
+}
+
+const user:userData = {
+data:{
+ id:1
+}
+}
+
+# OR
+
+type UserData = DataContainer<{
+id:number;
+    name:string;
+}>
+
+
+
 ## Create Table component using Generics
 
 ```
