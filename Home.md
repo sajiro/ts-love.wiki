@@ -1,3 +1,27 @@
+## (design system / styling ) typehelper for custom type with random type
+
+```
+ type IconSize  = LooseAutoComplete<"sm" | "xs">;
+type LooseAutoComplete<T extends string> = T | Omit<"string, T">
+
+interface IconProps {
+size:Iconsize;
+}
+
+export const Icon - (props:IconProps) => {
+return <></>
+}
+
+const Component = () => {
+return (
+ <>
+ <Icon size= "xs"></Icon>
+<Icon size= "something"></Icon>
+</>
+)
+}
+
+```
 ## Create new set 
 
 ```
