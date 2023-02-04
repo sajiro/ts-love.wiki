@@ -1,6 +1,10 @@
 ## Create new set 
 
 ```
+export const createSet = <T>() => {
+   return new Set<T>();
+};
+
 
 const createSet = <TItem> () : Set<TItem> => {
 return new Set()
