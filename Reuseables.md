@@ -8,3 +8,8 @@
 8. [ENTITY_FETCHING](https://github.com/sajiro/ts-love/wiki/ENTITY_FETCHING)
 9. [VALID_BRAND](https://github.com/sajiro/ts-love/wiki/VALID_BRAND)
 10. [CURRENCY_CONVERT](https://github.com/sajiro/ts-love/wiki/CURRENCY_CONVERT)
+11. [INDEX_SIGNATURE](https://github.com/sajiro/ts-love/wiki/INDEX_SIGNATURE)
+12. [ASSERTION](https://github.com/sajiro/ts-love/wiki/ASSERTION)
+13. [FILTER_UNDEFINED_VALUES](https://github.com/sajiro/ts-love/wiki/FILTER_UNDEFINED_VALUES)
+14. [REUSEABLE_CONTEXT](https://github.com/sajiro/ts-love/wiki/REUSEABLE_CONTEXT)
+15. [FETCHERS](https://github.com/sajiro/ts-love/wiki/FETCHERS)
