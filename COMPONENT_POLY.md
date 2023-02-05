@@ -1,4 +1,4 @@
-###COMPONENT
+## COMPONENT
 ```
 <Text as="h1" size="sm">SAMPLE</Text>
 <Text as="label"  htmlFor="someId" size="sm">Label</Text>
