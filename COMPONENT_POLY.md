@@ -57,6 +57,7 @@ type positionProps = {
 ```
 
 ## PRESTRICT PROPS OF COMPONENT
+### if isNEgative is there isPOsitive should not be allowed
 
 ```
 type RandomNUmberType = {
