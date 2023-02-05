@@ -55,3 +55,5 @@ type positionProps = {
 }
 
 ```
+
+## POSITION PPROPS USING UNION EXLUDE
