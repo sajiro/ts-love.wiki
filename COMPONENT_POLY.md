@@ -1,4 +1,4 @@
-## COMPONENT
+### COMPONENT
 ```
 <Text as="h1" size="sm">SAMPLE</Text>
 <Text as="label"  htmlFor="someId" size="sm">Label</Text>
@@ -27,7 +27,7 @@ export const Text = <E extends React.ElementType = 'div'>({
 
 ```
 
-###BUTTON COMPONENT EXTENDED
+### BUTTON COMPONENT EXTENDED
 ```
 type ButtonProp = {
   variant: 'primary' | 'secondary'
