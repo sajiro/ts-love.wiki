@@ -1,3 +1,4 @@
+###COMPONENT
 ```
 <Text as="h1" size="sm">SAMPLE</Text>
 <Text as="label"  htmlFor="someId" size="sm">Label</Text>
@@ -24,4 +25,19 @@ export const Text = <E extends React.ElementType = 'div'>({
   return <Component className={size + '' + color}>{children}</Component>;
 };
 
+```
+
+###BUTTON COMPONENT EXTENDED
+```
+type ButtonProp = {
+  variant: 'primary' | 'secondary'
+} & React.ComponentProps<'button'>
+
+export const CustomButton = ({variant, children, ...popo}: ButtonProp) =>{
+  return (
+    <button className={variant} {...popo}> {children}</button>
+  )
+}
+
+<CustomButton variant='primary' onClick={()=> console.log('clicked' )}>PRimary button</CustomButton>
 ```
