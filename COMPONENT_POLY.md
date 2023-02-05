@@ -56,4 +56,30 @@ type positionProps = {
 
 ```
 
-## POSITION PPROPS USING UNION EXLUDE
+## PRESTRICT PROPS OF COMPONENT
+
+```
+type RandomNUmberType = {
+  value: number;
+};
+
+type PositiveNumber = RandomNUmberType & {
+  isPositive: boolean;
+  isNegative?: never;
+};
+
+type NegativeNumber = RandomNUmberType & {
+  isNegative: boolean;
+  isPositive?: never;
+};
+
+type randomNumberProps = PositiveNumber | NegativeNumber;
+
+export const RandomNumber = ({ isPositive, isNegative }: randomNumberProps) => {
+  return <div>{`${isPositive} + ${isNegative}`}</div>;
+};
+
+export const RandomNumberCompo = () => {
+  return <RandomNumber value={1} isNegative  />;
+};
+```
