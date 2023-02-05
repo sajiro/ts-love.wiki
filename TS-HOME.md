@@ -1,3 +1,23 @@
+## Module into types
+
+```
+//constants.ts 
+
+export const ADD_TODO = "ADD_TODO";
+export const DELETE_TODO = "DELETE_TODO ";
+export const EDIT_TODO = "EDIT_TODO ";
+
+//main.ts file
+export type ActionModule = typeof import ("./constants");
+
+export type Actions = ActionModule[keyof ActionModule];
+// this is like below 
+
+export type Actions = "ADD_TODO" | "DELETE_TODO" | "EDIT_TODO"
+
+
+```
+
 ## (design system / styling ) typehelper for custom type with random type
 
 ```
