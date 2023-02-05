@@ -31,7 +31,9 @@ export const Text = <E extends React.ElementType = 'div'>({
 ```
 type ButtonProp = {
   variant: 'primary' | 'secondary'
-} & React.ComponentProps<'button'>
+children: string; // accept only string and not a div or other element
+} & Omit<React.ComponentProps<'button'>, 'children'>
+//React.ComponentProps<'button'> - original all props of button
 
 export const CustomButton = ({variant, children, ...popo}: ButtonProp) =>{
   return (
