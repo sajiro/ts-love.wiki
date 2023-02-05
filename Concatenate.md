@@ -1,3 +1,4 @@
+```
 import { expect, it } from "vitest";
 import { Equal, Expect } from "../helpers/type-utils";
 
@@ -86,3 +87,5 @@ it("Should fail when the object passed in does not contain firstName", () => {
     concatenateFirstNameAndLastName,
   );
 });
+
+```
