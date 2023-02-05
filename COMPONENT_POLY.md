@@ -44,7 +44,7 @@ export const CustomButton = ({variant, children, ...popo}: ButtonProp) =>{
 <CustomButton variant='primary' onClick={()=> console.log('clicked' )}>PRimary button</CustomButton>
 ```
 
-##POSITION PPROPS USING UNION EXLUDE
+## POSITION PPROPS USING UNION EXLUDE
 ```
 type Horizontal = 'right' | 'left' | 'center'
 type Vertical = 'top' | 'center' | 'bottom'
