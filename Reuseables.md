@@ -13,3 +13,4 @@
 13. [FILTER_UNDEFINED_VALUES](https://github.com/sajiro/ts-love/wiki/FILTER_UNDEFINED_VALUES)
 14. [REUSEABLE_CONTEXT](https://github.com/sajiro/ts-love/wiki/REUSEABLE_CONTEXT)
 15. [FETCHERS](https://github.com/sajiro/ts-love/wiki/FETCHERS)
+16. [COMPONENT_POLY](https://github.com/sajiro/ts-love/wiki/COMPONENT_POLY)
