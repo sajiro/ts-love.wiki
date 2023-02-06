@@ -1,3 +1,28 @@
+## Type Predicates (using IS)
+
+```
+//#Type Predicates
+
+type FinalInvoice = {
+  name: "FinalInvoice";
+};
+
+type DraftInvoice = {
+  name: "DraftInvoice";
+};
+
+type Invoice = FinalInvoice | DraftInvoice;
+
+const isFinalInvoice = (invoice: Invoice): invoice is FinalInvoice => {
+  return (invoice.name = "FinalInvoice");
+};
+
+const isDraftInvoice = (invoice: Invoice): invoice is DraftInvoice => {
+  return (invoice.name = "DraftInvoice");
+};
+```
+
+
 ## Module into types
 
 ```
