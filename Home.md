@@ -198,7 +198,7 @@ class Queue {
       queue.push("1"); // Oops a mistake
 
 ```
-## Adding or implement new  dynamic properties in a type
+## Adding or implement new  dynamic properties in a type(discriminated unions)
 ```
 type User = {
   id: number;
