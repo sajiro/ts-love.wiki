@@ -35,11 +35,11 @@ type DraftInvoice = {
 type Invoice = FinalInvoice | DraftInvoice;
 
 const isFinalInvoice = (invoice: Invoice): invoice is FinalInvoice => {
-  return (invoice.name = "FinalInvoice");
+  return invoice.name === "FinalInvoice";
 };
 
 const isDraftInvoice = (invoice: Invoice): invoice is DraftInvoice => {
-  return (invoice.name = "DraftInvoice");
+  return invoice.name === "DraftInvoice";
 };
 ```
 
