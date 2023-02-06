@@ -41,6 +41,12 @@ const isFinalInvoice = (invoice: Invoice): invoice is FinalInvoice => {
 const isDraftInvoice = (invoice: Invoice): invoice is DraftInvoice => {
   return invoice.name === "DraftInvoice";
 };
+
+const amo : Invoice = {
+  name:"DraftInvoice"
+}
+
+console.log(isFinalInvoice(amo));
 ```
 
 
