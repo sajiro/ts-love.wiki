@@ -1,3 +1,24 @@
+## Typescript "IN" operator
+
+```
+export const PrintDeliminated = (doc: DeliminatedDoc) => {
+  return <></>;
+};
+
+export const PrintPlain = (doc: PlainDoc) => {
+  return <></>;
+};
+
+export const PrintDoc = (doc: DeliminatedDoc | PlainDoc) => {
+  if ("field" in doc) {
+    PrintDeliminated();
+  } else {
+    PrintPlain();
+  }
+};
+
+```
+
 ## Type Predicates (using IS)
 
 ```
