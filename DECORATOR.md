@@ -1,3 +1,4 @@
+```
 let currentUser = {user: "peter", roles : [{role:"user"}, {role:"admin"}] };
 
 function IsInRole(role : string) : boolean {
@@ -86,3 +87,4 @@ currentUser = {user: "bob", roles : [{role:"user"}] };
 TestDecoratorExample(new DecoratedExampleMethodDecoration());
 
 TestDecoratorExample(new RoleCheck());
+```
