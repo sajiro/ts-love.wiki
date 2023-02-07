@@ -76,3 +76,19 @@ const carEngine:Engine<Car> = {
   type:"bio" // should be error, 
 }
 ``
+
+## OMIT
+
+```
+import {Button, ButtonProps} from "@material-ui/core"
+
+type Props = Omit<ButtonProps, "variant">;
+//if use ButtonProps directly in react FC it will get all the props of the material button
+//Omit will remove the "variant" props
+const BrandButton: React.FC<Props> = ({children, ...rest}) => {
+  return <Button {...rest}>{children}</Button>
+}
+
+export default BrandButton
+
+```
