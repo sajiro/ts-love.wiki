@@ -37,3 +37,34 @@ const result: {
 because we are filtering 
 */
 ```
+
+##
+
+```
+type Diesel = {
+  type: "petroleum" | "bio" | "synthetic";
+};
+
+type Gasoline = {
+  type: "hybrid" | "conventional";
+};
+
+type Bus = {
+  engine: Diesel;
+};
+
+type Car = {
+  engine: Gasoline;
+};
+
+type Engine<T> = T extends {engine:unknown } ? T["engine"] : never;
+type BusEngine = Engine<Bus>
+
+const busEngine : BusEngine = {
+  type:"bio"
+}
+
+const carEngine:Engine<Car> = {
+  type:"bio" // should be error, 
+}
+``
