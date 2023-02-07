@@ -10,9 +10,10 @@ type Trip =
     }
   | { originUuid: string };
 
-
 // get a type from a discriminated type
 type TripWithOriginRef = Extract<Trip, { originUuid: string }>;
+type TripWithOriginWhole = Extract<Trip, { origin: { uuid: string } }>;
+
 const tripWithOriginRef = { originUuid: "123" };
 
 const tripWithOriginWhole = {
@@ -25,9 +26,15 @@ const hasOriginRef = (trip: Trip): trip is TripWithOriginRef => {
   return "originUuid" in trip;
 };
 
+const isDraft = (trip: Trip): trip is TripWithOriginWhole => {
+  return "origin" in trip;
+};
+
 // get the TripWithOriginRef using filter
 const result = [tripWithOriginRef, tripWithOriginWhole].filter(hasOriginRef);
 console.log(result);
+
+console.log(isDraft(tripWithOriginWhole))
 
 // hover result so you will see the importance
 /* type of the result should be 
@@ -36,6 +43,7 @@ const result: {
 }[] 
 because we are filtering 
 */
+
 ```
 
 ##
