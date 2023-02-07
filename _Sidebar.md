@@ -5,3 +5,4 @@
 4. [REUSABLE](https://github.com/sajiro/ts-love/wiki/Reuseables)
 5. [TS-GUARDS](https://github.com/sajiro/ts-love/wiki/GUARDS)
 6. [UTILITY](https://github.com/sajiro/ts-love/wiki/UTILITY_TYPES)
+7. [DECORATOR](https://github.com/sajiro/ts-love/wiki/DECORATOR)
