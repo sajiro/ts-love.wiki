@@ -90,5 +90,4 @@ const BrandButton: React.FC<Props> = ({children, ...rest}) => {
 }
 
 export default BrandButton
-
 ```
