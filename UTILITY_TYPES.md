@@ -75,7 +75,7 @@ const busEngine : BusEngine = {
 const carEngine:Engine<Car> = {
   type:"bio" // should be error, 
 }
-``
+```
 
 ## OMIT
 
