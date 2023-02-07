@@ -54,6 +54,9 @@ type positionProps = {
   variant: | Exclude<`${Vertical}-${Horizontal}`, 'center-center'> | 'center'
 }
 
+const variable: positionProps["variant"] = "bottom-right";
+
+
 ```
 
 ## PRESTRICT PROPS OF COMPONENT
