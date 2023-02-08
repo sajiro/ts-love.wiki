@@ -6,3 +6,4 @@
 5. [TS-GUARDS](https://github.com/sajiro/ts-love/wiki/GUARDS)
 6. [UTILITY](https://github.com/sajiro/ts-love/wiki/UTILITY_TYPES)
 7. [DECORATOR](https://github.com/sajiro/ts-love/wiki/DECORATOR)
+8. [SNIPPETS-TIPS](https://github.com/sajiro/ts-love/wiki/SNIPPETS-TIPS)
