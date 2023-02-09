@@ -20,9 +20,9 @@ type UserType = {
 
 type CombineTypes = AdminType | GuestType | UserType;
 
-type AorB = Extract<CombineTypes, { role: "guest" | "admin" | "user" }>;
+type AdminTypeOrGuestTypeOrUserType = Extract<CombineTypes, { role: "guest" | "admin" | "user" }>;
 
-const kamote:AorB = {
+const kamote:AdminTypeOrGuestTypeOrUserType  = {
     role:'guest',
      email:'rrrrrr'
 
@@ -36,7 +36,7 @@ const kamote:AorB = {
 }
 console.log(kamote);
 
-const f = (d:AorB) => d.role = 'admin';
+const f = (d:AdminTypeOrGuestTypeOrUserType ) => d.role = 'admin';
 console.log(f);
 ```
 
