@@ -1,3 +1,13 @@
+### //return the type of the function  if you dont know the type
+```
+function getChar() {
+  return {name: 'aaa', email: 'bbbb', age: 21}
+}
+
+type popo = ReturnType<typeof getChar>
+
+```
+
 ## ANOTHER DISCRIMINATED UNION SAMPLE
 
 ```
