@@ -7,3 +7,4 @@
 6. [UTILITY](https://github.com/sajiro/ts-love/wiki/UTILITY_TYPES)
 7. [DECORATOR](https://github.com/sajiro/ts-love/wiki/DECORATOR)
 8. [SNIPPETS-TIPS](https://github.com/sajiro/ts-love/wiki/SNIPPETS-TIPS)
+9. [Test](https://github.com/sajiro/ts-love/wiki/Test)
