@@ -1,4 +1,11 @@
 ```
+
+// if you are getting error on use state 
+<img width="518" alt="image" src="https://user-images.githubusercontent.com/2696350/219490219-cec22fe7-f3a1-4cf5-843c-739219ee1fc4.png">
+
+ //useStateMock.mockReturnValueOnce([selectedValueMock, jest.fn()]);
+ 
+
 describe('PricingOptionButton', () => {
   const onPressMock = jest.fn();
   const props = {
