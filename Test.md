@@ -1,3 +1,36 @@
+### TEST CODE
+
+```
+() => {
+    const mockSelected = 'pbm';
+
+    useStateMock.mockReturnValueOnce([selectedValueMock, jest.fn()]);
+
+    const testRenderer = renderer.create(
+      <PricingOptionGroup
+        options={mockOptionGroup}
+        onSelect={jest.fn()}
+        selected={mockSelected}
+      />
+    );
+
+    const container = testRenderer.root.findAllByType(View)[0];
+    const options = container.props.children;
+
+    options.forEach((option: ReactTestInstance, index: number) => {
+      const expectedTab = mockOptionGroup[index];
+
+      expect(option.props.title).toEqual(expectedTab.title);
+      expect(option.props.subText).toEqual(expectedTab.subText);
+      expect(option.props.memberPays).toEqual(expectedTab.memberPays);
+      expect(option.props.value).toEqual(expectedTab.value);
+
+      expect(option.props.testID).toEqual(`pricingOptionButton-${index}`);
+    });
+  }
+
+```
+
 ### if you are getting error on use state 
 ```
 //TypeError: undefined is not iterable (cannot read property Symbol(Symbol.iterator))
