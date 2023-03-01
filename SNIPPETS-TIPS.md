@@ -1,3 +1,8 @@
+### YARN Check deps
+```
+yarn why @types/react
+```
+
 ### //return the type of the function  if you dont know the type
 ```
 function getChar() {
