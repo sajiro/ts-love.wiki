@@ -1,3 +1,9 @@
+### getting container
+
+```
+const container = testRenderer.root.children[0] as ReactTestInstance;
+```
+
 ### TEST CODE
 
 ```
