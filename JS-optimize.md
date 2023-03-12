@@ -11,6 +11,7 @@ cont  [[key, value]] =  eventsMap
 ```
 
 ### Set for better performance 
+
 ```
 const  myArr = [1,2,3]
 //if you  dont want dups use set
@@ -90,7 +91,7 @@ const amp = structuredClone(wakoko)
 
 ``` 
 
-###Instead of using ParseInt etc..
+### Instead of using ParseInt etc..
 
 ```
 onChange = ( (e) => {
