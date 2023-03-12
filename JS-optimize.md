@@ -172,3 +172,38 @@ case 600: break;
 
 ```
 
+### SATIFIES in RECORD instead of just add its type
+
+```
+type Route = { path:string, children?: Routes};
+type Routes = Record<string, number>;
+
+const routes{
+  AUTH: {
+   path:'/login',
+   children:{
+      LOGIN: {
+           path:'/path'
+       }
+     }
+  },
+ HOME:{
+   path: '/home'
+ }
+} satifies Routes;
+
+routes.HOme.path // if will check if the routes.HOme have type children or not
+``` 
+
+### AS vs Satisfies  for inferring values
+
+```
+type COLOR = | string | {r: number , g:number, b:number}
+
+const  red = COLOR = "red";
+const green= 'green' as COLOR;
+const blue = 'blue' satifies COLOR;
+
+blue.g.// 
+```
+
