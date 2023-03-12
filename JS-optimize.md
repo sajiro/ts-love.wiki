@@ -99,3 +99,54 @@ const amp = e.target.valueAsNumber // amp will become a number or use valueasDat
 })
 ``
 
+### UseState hell
+
+```
+//instead of 
+const [startDate, setStartDate] = useState(null)
+const [id, setId] = useState(null)
+const [title, setStitle] = useState(null)
+
+// use useReducer like below (simple)
+
+const [event, updateEvent] = useReducer((prev, next) => {
+return {...prev, ...next}, {title:'', id:''}
+})
+
+
+// use useReducer like below (Advanced)
+
+const [event, updateEvent] = useReducer((prev, next) => {
+const newEvent = {...prev, ...next};
+//pass condition that  enforce startdate is not greater that the enddate 
+if (newEvent.startDate > newEvent.endDate){
+     newEvent.endDate = newEvent.startDate;
+}
+return newEvent
+}, {title:'', id:''}
+})
+
+
+<textField title={title}
+onChange = ( (e) => updateEvent({title:e.target.value}))
+</textField>
+<textField title={id}
+onChange = ( (e) => updateEvent({title:e.target.value}))
+</textField>
+
+```
+
+### dont use URL params like this 
+
+```
+const URL = `www.google.com/params/${id}/${name}` // not safe
+
+// use URL constructor , will also give safeGUards
+const url=  new URL('google.com);
+url.searchParams.set('id': id);
+url.searchParams.set('name': name);
+
+const res = await fetch(url)
+
+```
+
