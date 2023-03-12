@@ -58,6 +58,9 @@ function content(content:Content, type:COntentType) {
 
 ###Optimzie Await 
 
+
+```
+
 async function getPAgeData() {
  const user = await fetchUser()
   const products= await fetchProducts()
@@ -71,8 +74,5 @@ const results = await Promise.allSettled[fetchUser(), fetchProducts()])
   const [user, products] =  handle(result) // create results function to process the result
 
 }
-
-```
-
 
 ````
