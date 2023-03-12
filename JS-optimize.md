@@ -76,7 +76,7 @@ const results = await Promise.allSettled[fetchUser(), fetchProducts()])
 
 ````
 
-###Deep copy objects
+### Deep copy objects
 
 ```
 const wakoko = {
