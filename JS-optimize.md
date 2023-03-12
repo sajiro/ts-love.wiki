@@ -97,7 +97,7 @@ const amp = structuredClone(wakoko)
 onChange = ( (e) => {
 const amp = e.target.valueAsNumber // amp will become a number or use valueasData to it will be date
 })
-``
+```
 
 ### UseState hell
 
