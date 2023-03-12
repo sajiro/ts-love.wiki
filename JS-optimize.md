@@ -58,7 +58,6 @@ function content(content:Content, type:COntentType) {
 
 ###Optimzie Await 
 
-
 ```
 
 async function getPAgeData() {
@@ -76,3 +75,26 @@ const results = await Promise.allSettled[fetchUser(), fetchProducts()])
 }
 
 ````
+
+###Deep copy objects
+
+```
+const wakoko = {
+name:'aaa',
+id:'aaa'
+}
+
+const amp = structuredClone(wakoko)
+
+//yes we can do const amp = {...amp} but this will update the copied and orig object
+
+``` 
+
+###Instead of using ParseInt etc..
+
+```
+onChange = ( (e) => {
+const amp = e.target.valueAsNumber // amp will become a number or use valueasData to it will be date
+})
+``
+
