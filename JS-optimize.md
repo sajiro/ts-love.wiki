@@ -44,9 +44,35 @@ const content = await getContent()
 
 type Content  = Awaited<ReturnType><typeof getCOntent>
 type ContentType =  NonNullable<Parameters><typeof getContent>[0]>
+//ReturnType = gives you the return type of the func
+//but getCOntent is an async type that returns promise then we use AWaited to give the value of the promise resolved (will return {name:string, type: C0ntentType})
+
+// but what if we need arg type for getCOntent (meaning C0ntentType)
+// ContentKind  using Paramter to get a TUple(get [0]) use nonNUllable to give the exact type and remove any Null (will return Type contentKind = "page" | "section")
 
 
 function content(content:Content, type:COntentType) {
 //
 }
 ```
+
+###Optimzie Await 
+
+async function getPAgeData() {
+ const user = await fetchUser()
+  const products= await fetchProducts()
+
+  // use this instead for better performance but when one of them have error it will not catch err on each
+  const [user, products] =  await Promise.all([fetchUser(), fetchProducts()]) // for async concurrent
+
+
+// use this instead for best performance also for handling error
+const results = await Promise.allSettled[fetchUser(), fetchProducts()])
+  const [user, products] =  handle(result) // create results function to process the result
+
+}
+
+```
+
+
+````
