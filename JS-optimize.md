@@ -149,4 +149,26 @@ url.searchParams.set('name': name);
 const res = await fetch(url)
 
 ```
+###  fetch Async await = better use wretch 
+```
+try {
+ const result =  fetch('/user')
+   if (!result.ok){
+    throw new Error ('bad response', {cause:{result}})
+   }
+  const user = await result.json()
+}catch(err){
+handle(err)
+throw err
+}
+
+function handle(err){
+switch (err.cause.result.status){
+ case 400: break;
+case 500: break;
+case 600: break;
+
+}
+
+```
 
