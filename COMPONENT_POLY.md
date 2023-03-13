@@ -35,9 +35,9 @@ children: string; // accept only string and not a div or other element
 } & Omit<React.ComponentProps<'button'>, 'children'>
 //React.ComponentProps<'button'> - original all props of button
 
-export const CustomButton = ({variant, children, ...popo}: ButtonProp) =>{
+export const CustomButton = ({variant, children, ...rest}: ButtonProp) =>{
   return (
-    <button className={variant} {...popo}> {children}</button>
+    <button className={variant} {...rest}> {children}</button>
   )
 }
 
