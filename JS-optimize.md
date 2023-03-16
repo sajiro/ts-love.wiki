@@ -5,7 +5,12 @@ absoluteFill
 
 ```
 
+### if you want to add image that will preserve aspect ratio
 
+```
+preserveAspectRatio="xMidYMid slice"
+
+```
 
 
 ### Iteration / loops
