@@ -1,3 +1,57 @@
+### "undefined" problems  
+```
+type Member = {
+id:number,
+name:string
+}
+
+type Team = {
+   name:string,
+   members:Array<Member>,
+   currentMember:Member
+}
+
+function getTeamByMemberId(memberId:number):Team {
+   const members: Array<Member> = [/*...*/]
+   const member = members.find((m) =>  m.id === memberId); // change this to solution 1
+
+   return {// change this to solution 2
+     name:'my-team',
+     members,
+     currentMember: member // this will yell saying "type Member | undefined is not assignable to type Member"
+   }
+}
+
+#Solution 1
+ **Create function **
+
+function mustFind<T>(arr:Array<T>, predicate:(t:T) => boolean ) : T {
+   const item = arr.find(predicate);
+  //the magic
+  if (!item) throw new Error ('cannot find item)
+  return item;
+}
+
+// usage
+ const member = mustFind(members, m => m.id === memberId); // ok 
+
+#Solution 2
+ **use javascript getter in the return**
+
+return {
+     name:'my-team',
+     members,
+    get  currentMember () {
+      const member = members.find(m => m.id === memberId);
+      if (member) return member
+
+      throw new Error (`${memberId} not found`)
+   }
+}
+
+```
+
+
 ### YARN Check deps
 ```
 yarn why @types/react
