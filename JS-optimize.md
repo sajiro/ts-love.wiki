@@ -1,3 +1,13 @@
+### SHorthand of position:abosulute,margin 0, padding 0, etc....
+
+```
+absoluteFill 
+
+```
+
+
+
+
 ### Iteration / loops
 
 ```
