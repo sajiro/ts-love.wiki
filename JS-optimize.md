@@ -1,3 +1,18 @@
+### Swap values
+
+```
+let a = 10, b = 20
+
+#long method
+const tmp = a
+a = b;
+b =  tmp
+
+#short method
+
+[a,b] = [b,a]
+
+```
 ### SHorthand of position:abosulute,margin 0, padding 0, etc....
 
 ```
