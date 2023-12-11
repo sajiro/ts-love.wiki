@@ -1,4 +1,4 @@
-export default function App() {
+`export default function App() {
   const STUDENTS = [
     { id: 0, name: "aaa" },
     { id: 1, name: "bbb" },
@@ -29,4 +29,4 @@ export default function App() {
       </>
     </div>
   );
-}
+}`
