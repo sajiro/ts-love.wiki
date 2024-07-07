@@ -1,26 +1,17 @@
+###
+```// src/store.ts
+import { create } from 'zustand';
 
-`
-import { create } from 'zustand'
-
-const useCustomer = create((set) => ({
-  id: 0,
-setCustomer: (id) => { 
-  set({id})
-},
-setData: ({name}) => { 
-  set({name})
+interface CustomerState {
+  id: number;
+  name?: string;
+  setCustomer: (id: number) => void;
+  setData: (data: { name: string }) => void;
 }
-  //setCustomer: () => set((state) => ({ bears: state.bears + 1 })),
-  //removeAllBears: () => set({ bears: 0 }),
-}))
 
-
-const MyComponent = (id:number) => {
- const {id, setData}  = useQuery(  
-    ["customer", id], 
-    ()=> fetch(`/%{id}.json`),
-    {
-        onSuccess: setData
-    }
-)
-}`
+export const useCustomer = create<CustomerState>((set) => ({
+  id: 0,
+  setCustomer: (id) => set({ id }),
+  setData: (data) => set({ name: data.name }),
+}));
+```
