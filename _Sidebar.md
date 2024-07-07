@@ -10,3 +10,4 @@
 9. [Test](https://github.com/sajiro/ts-love/wiki/Test)
 10. [project](https://github.com/sajiro/ts-love/wiki/PROJECT)
 11. [JS-optimize](https://github.com/sajiro/ts-love/wiki/JS-optimize) 
+12. [REACT-QUERY+ZUSTAND](https://github.com/sajiro/ts-love/wiki/Zustand---react-query-async)
